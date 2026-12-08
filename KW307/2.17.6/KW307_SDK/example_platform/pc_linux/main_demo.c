@@ -48,6 +48,7 @@
 #include <time.h>
 
 #include "KW307_api.h"                /* pulls in KW307_io.h + KW307_protocol.h */
+#include "KW307_port.h"
 #include "kw307_example_linux.h"
 
 /* Demo scene selector — change DEMO_SCENE to retarget the demo
